@@ -81,7 +81,7 @@ This project is intended for use with Minecraft Bedrock Edition and is not an of
 
 ---
 
-## 🐛 Bug Reports & Feedback
+## Bug Reports & Feedback
 
 Found a bug or have a suggestion?
 
@@ -98,7 +98,7 @@ Clear reports help improve the project.
 
 ---
 
-## 👨‍💻 Developer
+## Developer
 
 **Independently developed and maintained by Abdul Rafay.**
 
