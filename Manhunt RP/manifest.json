@@ -1,0 +1,48 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Manhunt RP",
+    "description": "Manhunt: runners vs hunters",
+    "uuid": "e88c828b-9010-4cb0-8f96-2e58c770e185",
+    "pack_scope": "world",
+    "version": [
+      8,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "Compass resources",
+      "type": "resources",
+      "uuid": "233f8ae7-c82f-49ca-9c1f-bb080cda2152",
+      "version": [
+        8,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "752979e9-b4f6-48b2-953a-9009389cfbf9",
+      "version": [
+        8,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Abdul Rafay",
+      "EEN"
+    ],
+    "product_type": "addon"
+  }
+}

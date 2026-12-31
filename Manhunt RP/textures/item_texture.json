@@ -1,0 +1,102 @@
+{
+  "resource_pack_name": "manhunt",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "manhunt_compass_0": {
+      "textures": "textures/items/0"
+    },
+    "manhunt_compass_1": {
+      "textures": "textures/items/1"
+    },
+    "manhunt_compass_2": {
+      "textures": "textures/items/2"
+    },
+    "manhunt_compass_3": {
+      "textures": "textures/items/3"
+    },
+    "manhunt_compass_4": {
+      "textures": "textures/items/4"
+    },
+    "manhunt_compass_5": {
+      "textures": "textures/items/5"
+    },
+    "manhunt_compass_6": {
+      "textures": "textures/items/6"
+    },
+    "manhunt_compass_7": {
+      "textures": "textures/items/7"
+    },
+    "manhunt_compass_8": {
+      "textures": "textures/items/8"
+    },
+    "manhunt_compass_9": {
+      "textures": "textures/items/9"
+    },
+    "manhunt_compass_10": {
+      "textures": "textures/items/10"
+    },
+    "manhunt_compass_11": {
+      "textures": "textures/items/11"
+    },
+    "manhunt_compass_12": {
+      "textures": "textures/items/12"
+    },
+    "manhunt_compass_13": {
+      "textures": "textures/items/13"
+    },
+    "manhunt_compass_14": {
+      "textures": "textures/items/14"
+    },
+    "manhunt_compass_15": {
+      "textures": "textures/items/15"
+    },
+    "manhunt_compass_16": {
+      "textures": "textures/items/16"
+    },
+    "manhunt_compass_17": {
+      "textures": "textures/items/17"
+    },
+    "manhunt_compass_18": {
+      "textures": "textures/items/18"
+    },
+    "manhunt_compass_19": {
+      "textures": "textures/items/19"
+    },
+    "manhunt_compass_20": {
+      "textures": "textures/items/20"
+    },
+    "manhunt_compass_21": {
+      "textures": "textures/items/21"
+    },
+    "manhunt_compass_22": {
+      "textures": "textures/items/22"
+    },
+    "manhunt_compass_23": {
+      "textures": "textures/items/23"
+    },
+    "manhunt_compass_24": {
+      "textures": "textures/items/24"
+    },
+    "manhunt_compass_25": {
+      "textures": "textures/items/25"
+    },
+    "manhunt_compass_26": {
+      "textures": "textures/items/26"
+    },
+    "manhunt_compass_27": {
+      "textures": "textures/items/27"
+    },
+    "manhunt_compass_28": {
+      "textures": "textures/items/28"
+    },
+    "manhunt_compass_29": {
+      "textures": "textures/items/29"
+    },
+    "manhunt_compass_30": {
+      "textures": "textures/items/30"
+    },
+    "manhunt_compass_31": {
+      "textures": "textures/items/31"
+    }
+  }
+}

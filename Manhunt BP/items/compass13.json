@@ -1,0 +1,29 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "manhunt:compass13"
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "item.manhunt:compass"
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "manhunt_compass_13"
+        }
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:allow_off_hand": true,
+      "minecraft:glint": false,
+      "minecraft:rarity": "epic",
+      "minecraft:stacked_by_data": false,
+      "minecraft:tags": {
+        "tags": [
+          "manhunt:compass"
+        ]
+      }
+    }
+  }
+}
