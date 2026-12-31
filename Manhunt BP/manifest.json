@@ -6,7 +6,7 @@
     "uuid": "752979e9-b4f6-48b2-953a-9009389cfbf9",
     "pack_scope": "world",
     "version": [
-      8,
+      1,
       0,
       0
     ],
@@ -22,7 +22,7 @@
       "type": "data",
       "uuid": "cddac0f9-e72e-4436-a1cf-7e2e79f0b6e0",
       "version": [
-        8,
+        1,
         0,
         0
       ]

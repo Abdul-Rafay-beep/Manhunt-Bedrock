@@ -6,7 +6,7 @@
     "uuid": "e88c828b-9010-4cb0-8f96-2e58c770e185",
     "pack_scope": "world",
     "version": [
-      8,
+      1,
       0,
       0
     ],
@@ -22,7 +22,7 @@
       "type": "resources",
       "uuid": "233f8ae7-c82f-49ca-9c1f-bb080cda2152",
       "version": [
-        8,
+        1,
         0,
         0
       ]
@@ -32,7 +32,7 @@
     {
       "uuid": "752979e9-b4f6-48b2-953a-9009389cfbf9",
       "version": [
-        8,
+        1,
         0,
         0
       ]
